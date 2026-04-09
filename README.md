@@ -159,31 +159,6 @@ private const val BASE_URL = "http://192.168.x.x:8080"
 
 或在 `application-prod.yml` 中配置数据库连接。
 
-## 部署到云端
-
-### Render / Railway / Fly.io
-
-这些平台都支持 Gradle 构建。只需：
-1. 推送代码到 GitHub
-2. 连接仓库到平台
-3. 设置环境变量（如需要 MySQL）
-
-### Docker 部署
-
-创建 `Dockerfile`：
-```dockerfile
-FROM openjdk:17-jdk-slim
-COPY build/libs/*.jar app.jar
-ENTRYPOINT ["java", "-jar", "/app.jar"]
-```
-
-构建并运行：
-```bash
-./gradlew bootJar
-docker build -t cyberstock-backend .
-docker run -p 8080:8080 cyberstock-backend
-```
-
 ## 目录结构
 
 ```
