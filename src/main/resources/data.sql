@@ -1,0 +1,2 @@
+-- Initial data (optional, will be loaded by DataInitializer)
+-- This file can be used for additional test data
